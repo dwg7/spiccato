@@ -1709,7 +1709,7 @@ toho4|2013年9月～2013年12月
 vbm|火山基本図
 vbm_19hakoneyama_csr|火山基本図「箱根山」（陰影段彩）
 vbm_22izuoshima_chocolate|火山基本図（透過）
-vbmd_bm|火山基本図データ（基図）
+vbmd_bm|火山基本図（旧：火山基本図データ（基図））
 vbmd_colorrel|火山基本図データ（陰影段彩図）
 vbmd_pm|火山基本図データ（写真地図）
 vlcd|火山土地条件図
