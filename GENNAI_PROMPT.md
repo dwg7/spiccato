@@ -1759,7 +1759,7 @@ vlcd_zao|蔵王山
 
 ## カタログ2: stars-optgeo(catalog=`https://stars.optgeo.org/catalog`、`type=martin`)
 
-以下は全source_id(52件)。通常の`#q=`形式で使える(例: `...#q=catalog=https://stars.optgeo.org/catalog&type=martin&req=seamlessphoto512&bbox=...`):
+以下は全source_id(54件)。通常の`#q=`形式で使える(例: `...#q=catalog=https://stars.optgeo.org/catalog&type=martin&req=seamlessphoto512&bbox=...`):
 
 ```text
 ax-asahikawa|data/tiles/ax-asahikawa.pmtiles
@@ -1796,8 +1796,10 @@ hih-fishfarm-closed-final|FAO Hand-in-Hand: Closed-System Fish Farming Suitabili
 hih-fishfarm-extensive|FAO Hand-in-Hand: Extensive Fish Farming Suitability
 hih-fishfarm-open|FAO Hand-in-Hand: Open Fish Farming Suitability
 japan-seamless-aerial-z18|GSI seamlessphoto z18
+jma_1saibun_hkd|JMA 一次細分区域等（北海道）
 kitaphoto|GSI seamlessphoto low-zoom patch (kitaphoto)
 kitaphoto17|
+ksj_n03_hkd|国土数値情報 行政区域（北海道）N03 2023
 mapterhorn-japan-bridge|Mapterhorn Japan Bridge: nationwide terrain
 mapterhorn-japan-bridge-lineage|Mapterhorn Japan Bridge: source lineage
 openstreetmap_jp_planet|OpenMapTiles
