@@ -1768,7 +1768,7 @@ bvmap-koicha|
 bvmap-koicha-hokkaido|bvmap-koicha-hokkaido-roads-seams
 bvmap-koicha-tokyo|
 dorayaki-kawazu|kawazu-tiled: tile-aligned build, aggregated z16,15, maxzoom z17
-dorayaki-nagasaki|nagasaki-s5: tile-aligned build, aggregated z16,15,14,13, maxzoom z17
+dorayaki-nagasaki|nagasaki-s6: tile-aligned build, aggregated z16,15,14,13, maxzoom z17
 dorayaki-numazu|VIRTUAL SHIZUOKA MMS 08NE2701 (Numazu, coarse): aggregated z18, maxzoom z19 (1 level) (Surfel Block v6)
 dorayaki-sasebo|sasebo-d24: tile-aligned build, aggregated z16,15,14,13, maxzoom z17
 freetown-mapterhorn|Freetown urban drone orthophoto (sensitive areas blurred)
