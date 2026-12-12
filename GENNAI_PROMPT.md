@@ -1759,7 +1759,7 @@ vlcd_zao|蔵王山
 
 ## カタログ2: stars-optgeo(catalog=`https://stars.optgeo.org/catalog`、`type=martin`)
 
-以下は全source_id(56件)。通常の`#q=`形式で使える(例: `...#q=catalog=https://stars.optgeo.org/catalog&type=martin&req=seamlessphoto512&bbox=...`):
+以下は全source_id(57件)。通常の`#q=`形式で使える(例: `...#q=catalog=https://stars.optgeo.org/catalog&type=martin&req=seamlessphoto512&bbox=...`):
 
 ```text
 ax-asahikawa|data/tiles/ax-asahikawa.pmtiles
@@ -1771,6 +1771,7 @@ dorayaki-kawazu|kawazu-tiled: tile-aligned build, aggregated z16,15, maxzoom z17
 dorayaki-nagasaki|nagasaki-s6: tile-aligned build, aggregated z16,15,14,13, maxzoom z17
 dorayaki-numazu|VIRTUAL SHIZUOKA MMS 08NE2701 (Numazu, coarse): aggregated z18, maxzoom z19 (1 level) (Surfel Block v6)
 dorayaki-sasebo|sasebo-d24: tile-aligned build, aggregated z16,15,14,13, maxzoom z17
+equaltiles-hokkaido-face1|bvmapet — bvmap-koicha in EqualTiles
 equaltiles-sapporo-face1|bvmapet — bvmap-koicha in EqualTiles
 equaltiles-syowa-face8|bvmapet Syowa Station in EqualTiles
 freetown-mapterhorn|Freetown urban drone orthophoto (sensitive areas blurred)
